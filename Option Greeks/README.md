@@ -1,5 +1,8 @@
-# Option Greeks Papers
+# Black & Scholes and Option Greeks 
 
-This folder is for storing papers related to option Greeks, such as Delta, Gamma, Vega, Theta, Vanna, Charm, and Volga.
+Everything you need to know regarding Black & Scholes Option model and Greeks
 
-Add new papers to this folder to keep them together.
+Material:
+1) Black & Scholes paper
+2) Greek Theory Deep Dive: Delta, Gamma, Vega, Theta, Vanna, Volga, Charm
+3) Excel Greeks Practice
